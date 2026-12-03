@@ -131,7 +131,7 @@
                                 "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
-                                "checklist":  "Montada",
+                                "checklist":  "Despachada",
                                 "assunto":  "Gestão de metas",
                                 "dataUltimoContato":  "2026-11-25",
                                 "obs":  "PARABENIZEI PELAS VENDAS, ELA ME DISSE QUE TEM ALGUNS CONSERTO QUE VAI MANDAR "
@@ -149,7 +149,7 @@
                                 "situacaoPg":  "",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "Kathlyn",
-                                "checklist":  "",
+                                "checklist":  "Montada",
                                 "assunto":  "Gestão de metas",
                                 "dataUltimoContato":  "2026-11-30",
                                 "obs":  "DEI OS PARABENS PELAS VENDAS, INCENTIVEI A VENDER MAIS , ELA ME DISSE QUE ESTA MT FELIZ COM AS VENDAS, E QUE VAI TENTAR VENDER MAIS "
@@ -239,7 +239,7 @@
                                 "situacaoPg":  "",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
-                                "checklist":  "",
+                                "checklist":  "Montada",
                                 "assunto":  "",
                                 "dataUltimoContato":  "2026-11-30",
                                 "obs":  "ENTREI EM CONTATO PARA SABER DAS VENDAS, ME DISSE QUE ESTA DIFICIL ESSE MES, MAS QUE ESTA INDO ATRAS E NOVAS CLIENTE, DEI DICAS PARA ELA"
@@ -275,7 +275,7 @@
                                 "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
-                                "checklist":  "",
+                                "checklist":  "Entregue",
                                 "assunto":  "Gestão de metas",
                                 "dataUltimoContato":  "2026-11-26",
                                 "obs":  "FAELI COM ELA SOBRE AS VENDAS DELA PARABENIZEI E FALEI SOBRE A CAMPNHA  ELA DISSE QUE VAI TENTAR VENDER MAIS PARA CONSEGUIR 1500 QUE É A META DELA "
@@ -296,13 +296,13 @@
                                 "checklist":  "",
                                 "assunto":  "Desempenho de vendas",
                                 "dataUltimoContato":  "2026-11-25",
-                                "obs":  "ME DISSE QUE VAI SAIR, POIS AS VENDAS ESTA MUITO RUIM, CVS COM ELA FALEI QUE MUDARIA ELA PARA BASICA SE ELA QUISER, ME DISSE QUE QUER SIM IR PARA A BASICA ATE AS COISAS MELJORAR "
+                                "obs":  "vai sair "
                             },
                    "3403":  {
                                 "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
-                                "checklist":  "",
+                                "checklist":  "Despachada",
                                 "assunto":  "Desempenho de vendas",
                                 "dataUltimoContato":  "2026-11-26",
                                 "obs":  "MANDEI MENSAGEM PARA ELA FALANDO SOBRE A CAMPNHA MAIS ELA AINDA NÃO ME RESPONDEU , INCENTIVEI ELA A VENDER MAIS PARA CONSEGUIR A CAMPANHA , ELA DISSE QUE AINDA NÃO TEM VENDAS MAIS QUE ESTA CORRENDO ATRAS "
@@ -329,7 +329,7 @@
                                 "situacaoPg":  "",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
-                                "checklist":  "",
+                                "checklist":  "Montada",
                                 "assunto":  "Pré-baixa",
                                 "dataUltimoContato":  "2026-11-27",
                                 "obs":  "ENTREI EM CONTATO COM ELA PARA FALA SE ELA TERIA VENDAS POIS ELA ESTAVA ZERADA  , ELA DISSE QUE IRIA LANÇAR POIS SÓ CONSEGUIU VENDER ESSE VALOR MAIS QUE VAI CORRER ATRAS "
@@ -338,7 +338,7 @@
                                 "situacaoPg":  "",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
-                                "checklist":  "",
+                                "checklist":  "Montada",
                                 "assunto":  "",
                                 "dataUltimoContato":  "2026-11-30",
                                 "obs":  "ENTREI EM CONTATO PARA INCENTIVAR ELA A VENDER MAIS , DEI DICAS, FALEI PARA APROVEITAS AGORA O FINAL DE ANO QUE E A MELHOR EPOCA PARA VENDAS, ME DISSE QUE VAI CORRER ATRAS, E QUE A META DELAS E VENDER MAIS DE MIL "
@@ -864,7 +864,7 @@
                          "ana paula ferreira fernandes":  "",
                          "erica aparecida silva ovidio":  "Kathlyn",
                          "priscila do carmo bonomo":  "",
-                         "sara neves cardoso":  "Kathlyn",
+                         "sara neves cardoso":  "",
                          "maria eduarda silva":  "Silvia",
                          "jaqueline aparecida martins":  "Kathlyn",
                          "bruna da silva viana":  "Silvia",
