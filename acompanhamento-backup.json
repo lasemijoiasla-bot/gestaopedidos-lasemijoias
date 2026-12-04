@@ -5,7 +5,7 @@
                                 "situacaoPg":  "",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
-                                "checklist":  "",
+                                "checklist":  "Montada",
                                 "assunto":  "",
                                 "dataUltimoContato":  "2026-11-30",
                                 "obs":  "ENTREI EM CONTATO PARA VER COMO ESTA INDO AS VENDAS DELA, ME DISSE QUE TEM VENDAS PARA LANÇAR, SO NAO LANÇOU AINDA PQ ESTA SEM TEMPO, DISSE QUE IRA LANÇAR"
@@ -23,13 +23,13 @@
                                 "situacaoPg":  "",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
-                                "checklist":  "",
+                                "checklist":  "Montada",
                                 "assunto":  "Gestão de metas",
                                 "dataUltimoContato":  "2026-11-26",
                                 "obs":  "PARABENIZEI ELA PELAS VENDAS INCENTIVEI ELA A VENDER MAIS PARA GANHAR A CAMPANHA / ELA DISSE QUE NÃO VAI CONSEGUIR VENDER MAIS  PARA CONSEGUIR A CAMPNHA DE DEZEMBRO , CONVERSEI COM ELA E INCENTIVEI , ELA DISSE QUE VAI TENTA "
                             },
                    "3302":  {
-                                "situacaoPg":  "",
+                                "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
                                 "checklist":  "Montada",
@@ -119,10 +119,10 @@
                                 "obs":  "ENTREI EM CONTATO PARA SABER COMO ESTA INDO AS VENDAS DELA, ME DISSE QUE TEM VENDAS, POREM O FILHO FICOU INTERNADO E NAO TEVE TEMPO DE LANÇAR, E QUE ESTA CORRENDO ATRAS PARA VENDER  MAIS "
                             },
                    "3375":  {
-                                "situacaoPg":  "",
+                                "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "Kathlyn",
-                                "checklist":  "Montada",
+                                "checklist":  "Despachada",
                                 "assunto":  "Gestão de metas",
                                 "dataUltimoContato":  "2026-11-25",
                                 "obs":  "ENTREI EM CONTATO PARA PARABENIZAR ELA PELAS VENDAS, E INCENTIVEI ELA A VENDER MAIS, ME DISSE QUE ESSA SEMANA FOI RUIM PQ A FILHA E O MARIDO FICOU DOENTE, MAS QUE VAI TENTAR VENDER MAIS "
@@ -155,7 +155,7 @@
                                 "obs":  "DEI OS PARABENS PELAS VENDAS, INCENTIVEI A VENDER MAIS , ELA ME DISSE QUE ESTA MT FELIZ COM AS VENDAS, E QUE VAI TENTAR VENDER MAIS "
                             },
                    "3380":  {
-                                "situacaoPg":  "",
+                                "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
                                 "checklist":  "Montada",
@@ -173,7 +173,7 @@
                                 "obs":  "PARABENIZEI ELA SOBRE AS VENDAS E POR TER CONSEGUIDO A CAMPNHA E INCENTIVEI ELA A VENDER MAIS ESTOU AGUARDADNO O RETORNO"
                             },
                    "3383":  {
-                                "situacaoPg":  "",
+                                "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
                                 "checklist":  "Montada",
@@ -326,7 +326,7 @@
                                 "obs":  ""
                             },
                    "3409":  {
-                                "situacaoPg":  "",
+                                "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
                                 "checklist":  "Montada",
@@ -344,7 +344,7 @@
                                 "obs":  "ENTREI EM CONTATO PARA INCENTIVAR ELA A VENDER MAIS , DEI DICAS, FALEI PARA APROVEITAS AGORA O FINAL DE ANO QUE E A MELHOR EPOCA PARA VENDAS, ME DISSE QUE VAI CORRER ATRAS, E QUE A META DELAS E VENDER MAIS DE MIL "
                             },
                    "3412":  {
-                                "situacaoPg":  "",
+                                "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
                                 "checklist":  "",
@@ -365,7 +365,7 @@
                                 "situacaoPg":  "",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
-                                "checklist":  "",
+                                "checklist":  "Montada",
                                 "assunto":  "Outros",
                                 "dataUltimoContato":  "2026-11-27",
                                 "obs":  "NÃO LANÇA MAIS SEMPRE FALO COM ELA "
@@ -374,7 +374,7 @@
                                 "situacaoPg":  "",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
-                                "checklist":  "",
+                                "checklist":  "Montada",
                                 "assunto":  "Gestão de metas",
                                 "dataUltimoContato":  "2026-11-26",
                                 "obs":  "Entrei em contato com ela falei sobre a campanha dos pontos e incentivei ela vender mais!  ELA DISSE QUE ESSE MES ESTA UM POUCO DIFICIL POIS ELA VIAJOU E DEU UMA ATRASADA NAS VENDAS "
@@ -953,7 +953,7 @@
                          "francinara lino casaroto caetano":  "Kathlyn",
                          "marina dos reis araujo":  "Silvia",
                          "raissa fabiam borges rocha":  "",
-                         "liziane da silva anselmo guirelli":  "Kathlyn",
+                         "liziane da silva anselmo guirelli":  "",
                          "samantha aparecida faria reis":  "Amanda",
                          "elionai dias da costa soares":  "Kathlyn",
                          "diana cris dos santos rodrigues":  "Kathlyn",
