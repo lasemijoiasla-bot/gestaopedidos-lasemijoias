@@ -23,7 +23,7 @@
                                 "situacaoPg":  "",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
-                                "checklist":  "Montada",
+                                "checklist":  "Entregue",
                                 "assunto":  "Gestão de metas",
                                 "dataUltimoContato":  "2026-11-26",
                                 "obs":  "PARABENIZEI ELA PELAS VENDAS INCENTIVEI ELA A VENDER MAIS PARA GANHAR A CAMPANHA / ELA DISSE QUE NÃO VAI CONSEGUIR VENDER MAIS  PARA CONSEGUIR A CAMPNHA DE DEZEMBRO , CONVERSEI COM ELA E INCENTIVEI , ELA DISSE QUE VAI TENTA "
@@ -32,7 +32,7 @@
                                 "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
-                                "checklist":  "Montada",
+                                "checklist":  "Entregue",
                                 "assunto":  "Desempenho de vendas",
                                 "dataUltimoContato":  "2026-11-26",
                                 "obs":  "ENTREI EM CONTATO COM ELA E DISSE SOBRE A CAMPNHA E INCENTIVEI ELA A VENDER MAIS DISSE TAMBEM SOBRE OS PONTOS , ESTOU AGUARDANDO O RETORNO"
@@ -56,10 +56,10 @@
                                 "obs":  "ela saiu e esta no juri"
                             },
                    "3337":  {
-                                "situacaoPg":  "",
+                                "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "Silvia",
-                                "checklist":  "Montada",
+                                "checklist":  "Despachada",
                                 "assunto":  "Gestão de metas",
                                 "dataUltimoContato":  "2026-11-25",
                                 "obs":  "ELA HAVIA ME FALADO QUE IA PARAR DE VENDER, PQ IRIA MUDAR DE CIDADE, HJ ELA ME CHAMOU FALANDO QUE NAO VAI MAIS MUDAR, QUE VAI CONTINUAR COM A GENTE , E PARABENIZEI ELA PELAS VENDAS "
@@ -95,13 +95,13 @@
                                 "situacaoPg":  "",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
-                                "checklist":  "",
+                                "checklist":  "Montada",
                                 "assunto":  "Gestão de metas",
                                 "dataUltimoContato":  "2026-10-27",
                                 "obs":  "ENTREI EM CONTATO PARA SABER COMO ESTA INDO AS VENDAS DELA, SE PRECISA DE ALGUM SUPORTE E FALAR SOBRE A  CAMPANHA "
                             },
                    "3370":  {
-                                "situacaoPg":  "",
+                                "situacaoPg":  "SAIU",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
                                 "checklist":  "",
@@ -116,7 +116,7 @@
                                 "checklist":  "",
                                 "assunto":  "",
                                 "dataUltimoContato":  "2026-11-30",
-                                "obs":  "ENTREI EM CONTATO PARA SABER COMO ESTA INDO AS VENDAS DELA, ME DISSE QUE TEM VENDAS, POREM O FILHO FICOU INTERNADO E NAO TEVE TEMPO DE LANÇAR, E QUE ESTA CORRENDO ATRAS PARA VENDER  MAIS "
+                                "obs":  "saiu"
                             },
                    "3375":  {
                                 "situacaoPg":  "PAGO",
@@ -137,19 +137,19 @@
                                 "obs":  "PARABENIZEI PELAS VENDAS, ELA ME DISSE QUE TEM ALGUNS CONSERTO QUE VAI MANDAR "
                             },
                    "3378":  {
-                                "situacaoPg":  "",
+                                "situacaoPg":  "SAIU",
                                 "pedidoProximoMes":  "",
-                                "responsavelMontagem":  "Kathlyn",
+                                "responsavelMontagem":  "",
                                 "checklist":  "",
                                 "assunto":  "Desempenho de vendas",
                                 "dataUltimoContato":  "2026-11-30",
                                 "obs":  "FALEI COM ELA SOBRE METAS,INCENTIVEI A VENDER MAIS, ELA ME DISSE QUE ESTA CORRENTE ATRAS"
                             },
                    "3379":  {
-                                "situacaoPg":  "",
+                                "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "Kathlyn",
-                                "checklist":  "Montada",
+                                "checklist":  "Despachada",
                                 "assunto":  "Gestão de metas",
                                 "dataUltimoContato":  "2026-11-30",
                                 "obs":  "DEI OS PARABENS PELAS VENDAS, INCENTIVEI A VENDER MAIS , ELA ME DISSE QUE ESTA MT FELIZ COM AS VENDAS, E QUE VAI TENTAR VENDER MAIS "
@@ -158,16 +158,25 @@
                                 "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
-                                "checklist":  "Montada",
+                                "checklist":  "Despachada",
                                 "assunto":  "Gestão de metas",
                                 "dataUltimoContato":  "2026-11-25",
                                 "obs":  "PARABENIZEI ELA PELAS VENDAS, ME DISSE QUE TEM ALGUMAS ENCOMENDAS, PARA MIM MANDAR PRA ELA "
                             },
-                   "3382":  {
+                   "3381":  {
                                 "situacaoPg":  "",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
                                 "checklist":  "Montada",
+                                "assunto":  "",
+                                "dataUltimoContato":  "",
+                                "obs":  ""
+                            },
+                   "3382":  {
+                                "situacaoPg":  "PAGO",
+                                "pedidoProximoMes":  "",
+                                "responsavelMontagem":  "",
+                                "checklist":  "Despachada",
                                 "assunto":  "Campanha de premiação",
                                 "dataUltimoContato":  "2026-11-26",
                                 "obs":  "PARABENIZEI ELA SOBRE AS VENDAS E POR TER CONSEGUIDO A CAMPNHA E INCENTIVEI ELA A VENDER MAIS ESTOU AGUARDADNO O RETORNO"
@@ -176,7 +185,7 @@
                                 "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
-                                "checklist":  "Montada",
+                                "checklist":  "Despachada",
                                 "assunto":  "Gestão de metas",
                                 "dataUltimoContato":  "2026-11-25",
                                 "obs":  "PARABENIZEI PELAS VENDAS, INCENTIVEI ELA A VENDER MAIS, DISSE QUE ESTA MT FELIZ QUE NEM ACREDITA, PQ ESTA NO 3 MES QUE OS OUTROS ELA TINHA QUE PEGAR PEÇAS PARA ELA PODER ATINGIR OS 500"
@@ -200,19 +209,19 @@
                                 "obs":  "VAI SAIR, POIS NAO CONSEGUIU VENDER NADA, PEDI A DEVOLUÇAO DE TODO O MATERIAL "
                             },
                    "3386":  {
-                                "situacaoPg":  "",
+                                "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
                                 "checklist":  "",
                                 "assunto":  "",
                                 "dataUltimoContato":  "2026-11-25",
-                                "obs":  "VAI SAIR , DISSE QUE NAO TEM VENDAS, JA DEMOS CHANCE PARA ELA MES PASSADO"
+                                "obs":  "saiu"
                             },
                    "3390":  {
                                 "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
-                                "checklist":  "Despachada",
+                                "checklist":  "Entregue",
                                 "assunto":  "Outros",
                                 "dataUltimoContato":  "2026-11-26",
                                 "obs":  "FALEI COM ELA SOBRE A CAMPNHA E TAMBEM FALEI COM ELA SOBRE AS VENDAS E INCENTIVEI / ELA DISSE QUE VAI TENTAR VENDER MAIS PARA CONSEGUIR A CAMPANHA "
@@ -221,16 +230,16 @@
                                 "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
-                                "checklist":  "Despachada",
+                                "checklist":  "Entregue",
                                 "assunto":  "Pré-baixa",
                                 "dataUltimoContato":  "2026-11-26",
                                 "obs":  "FALEI COM ELA SOBRE AS VENDAS SE TEM MAIS VENDAS PARA SEREM LANÇADAS E FALEI SOBRE A CAMPANHA /  A CIDADE DELA FOI ATINGIDA PELA CHUVA  ONDE O RIO TRANSBORDO ELA DISSE QUE VAI TENTAR VENDER MAIS UM POUCO ATE AMANHA 27/11"
                             },
                    "3393":  {
-                                "situacaoPg":  "",
+                                "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "Kathlyn",
-                                "checklist":  "",
+                                "checklist":  "Despachada",
                                 "assunto":  "",
                                 "dataUltimoContato":  "2026-11-30",
                                 "obs":  "INCENTIVEI A VENDER MAIS, DEI DICAS, ME DISSE QUE ESTA CORRENDO ATRAS"
@@ -262,6 +271,15 @@
                                 "dataUltimoContato":  "2026-11-26",
                                 "obs":  "NÃO VEIO BUSCAR A MALETA AINDA , JA ENTREI EM CONTATO E DISSE PARA ELA QUE DEI ATE ESSA SEMANA PARA BUSCAR A MALETA  SE ELA NÃO BUSCAR VOU RECOLHER O MATERIAL.\n\nPOIS A RESPOSTA DELA PARA NÃO VIM BUSCAR A MALETA FOI QUE ESTA SEM DINHEIRO , JA COVERSEI COM ELA PARA ELA SE DEDICAR DEI DICAS  ESTOU AGUA"
                             },
+                   "3397":  {
+                                "situacaoPg":  "",
+                                "pedidoProximoMes":  "",
+                                "responsavelMontagem":  "",
+                                "checklist":  "Montada",
+                                "assunto":  "",
+                                "dataUltimoContato":  "",
+                                "obs":  ""
+                            },
                    "3398":  {
                                 "situacaoPg":  "",
                                 "pedidoProximoMes":  "",
@@ -289,6 +307,15 @@
                                 "dataUltimoContato":  "2026-11-30",
                                 "obs":  "PARABENIZEI PELAS VENDAS, INCENTIVEI ELA A VENDAS MAIS "
                             },
+                   "3401":  {
+                                "situacaoPg":  "",
+                                "pedidoProximoMes":  "",
+                                "responsavelMontagem":  "",
+                                "checklist":  "Montada",
+                                "assunto":  "",
+                                "dataUltimoContato":  "",
+                                "obs":  ""
+                            },
                    "3402":  {
                                 "situacaoPg":  "",
                                 "pedidoProximoMes":  "",
@@ -302,7 +329,7 @@
                                 "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
-                                "checklist":  "Despachada",
+                                "checklist":  "Entregue",
                                 "assunto":  "Desempenho de vendas",
                                 "dataUltimoContato":  "2026-11-26",
                                 "obs":  "MANDEI MENSAGEM PARA ELA FALANDO SOBRE A CAMPNHA MAIS ELA AINDA NÃO ME RESPONDEU , INCENTIVEI ELA A VENDER MAIS PARA CONSEGUIR A CAMPANHA , ELA DISSE QUE AINDA NÃO TEM VENDAS MAIS QUE ESTA CORRENDO ATRAS "
@@ -325,20 +352,29 @@
                                 "dataUltimoContato":  "",
                                 "obs":  ""
                             },
+                   "3408":  {
+                                "situacaoPg":  "",
+                                "pedidoProximoMes":  "",
+                                "responsavelMontagem":  "",
+                                "checklist":  "Montada",
+                                "assunto":  "",
+                                "dataUltimoContato":  "",
+                                "obs":  ""
+                            },
                    "3409":  {
                                 "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
-                                "checklist":  "Montada",
+                                "checklist":  "Despachada",
                                 "assunto":  "Pré-baixa",
                                 "dataUltimoContato":  "2026-11-27",
                                 "obs":  "ENTREI EM CONTATO COM ELA PARA FALA SE ELA TERIA VENDAS POIS ELA ESTAVA ZERADA  , ELA DISSE QUE IRIA LANÇAR POIS SÓ CONSEGUIU VENDER ESSE VALOR MAIS QUE VAI CORRER ATRAS "
                             },
                    "3410":  {
-                                "situacaoPg":  "",
+                                "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
-                                "checklist":  "Montada",
+                                "checklist":  "Despachada",
                                 "assunto":  "",
                                 "dataUltimoContato":  "2026-11-30",
                                 "obs":  "ENTREI EM CONTATO PARA INCENTIVAR ELA A VENDER MAIS , DEI DICAS, FALEI PARA APROVEITAS AGORA O FINAL DE ANO QUE E A MELHOR EPOCA PARA VENDAS, ME DISSE QUE VAI CORRER ATRAS, E QUE A META DELAS E VENDER MAIS DE MIL "
@@ -347,19 +383,28 @@
                                 "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
-                                "checklist":  "",
+                                "checklist":  "Entregue",
                                 "assunto":  "Pré-baixa",
                                 "dataUltimoContato":  "2026-11-26",
                                 "obs":  "FALEI COM ELA SOBRE AS VENDAS E PERGUNTEI SE TEM MAIS VENDAS PARA LANÇAR / ELA DISSE QUE TEM MAIS VENDAS  POIS NÃO TEVE TEMPO PARA ESTA LANÇANDO AS VENDAS  MAIS QUE ESSE MES FOI UM MES FRACO , CONVERSEI COM ELA E INCENTIVEI E DEI DICAS , ELA VAI ESTA CORRENDO ATRAS PARA CONSEGUIR VENDER MAIS "
                             },
                    "3413":  {
-                                "situacaoPg":  "",
+                                "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
-                                "checklist":  "",
+                                "checklist":  "Montada",
                                 "assunto":  "Gestão de metas",
                                 "dataUltimoContato":  "2026-11-27",
                                 "obs":  "Entrei em contato com ela incentivei ela a vender mais e também falei pra ela sobre a campanha estou aguardando o retorno dela"
+                            },
+                   "3416":  {
+                                "situacaoPg":  "",
+                                "pedidoProximoMes":  "",
+                                "responsavelMontagem":  "",
+                                "checklist":  "Montada",
+                                "assunto":  "",
+                                "dataUltimoContato":  "",
+                                "obs":  ""
                             },
                    "3417":  {
                                 "situacaoPg":  "",
@@ -370,17 +415,26 @@
                                 "dataUltimoContato":  "2026-11-27",
                                 "obs":  "NÃO LANÇA MAIS SEMPRE FALO COM ELA "
                             },
-                   "3419":  {
+                   "3418":  {
                                 "situacaoPg":  "",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
-                                "checklist":  "Montada",
+                                "checklist":  "",
+                                "assunto":  "",
+                                "dataUltimoContato":  "",
+                                "obs":  "saiu"
+                            },
+                   "3419":  {
+                                "situacaoPg":  "PAGO",
+                                "pedidoProximoMes":  "",
+                                "responsavelMontagem":  "",
+                                "checklist":  "Entregue",
                                 "assunto":  "Gestão de metas",
                                 "dataUltimoContato":  "2026-11-26",
                                 "obs":  "Entrei em contato com ela falei sobre a campanha dos pontos e incentivei ela vender mais!  ELA DISSE QUE ESSE MES ESTA UM POUCO DIFICIL POIS ELA VIAJOU E DEU UMA ATRASADA NAS VENDAS "
                             },
                    "3420":  {
-                                "situacaoPg":  "",
+                                "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "Silvia",
                                 "checklist":  "Montada",
@@ -389,9 +443,9 @@
                                 "obs":  "ENTREI EM CONTATO, PERGUNTEI DAS VENDAS, DEI SUPORTE E DICAS, ELA ME DISSE QUE O PESSOAL DELA GOSTA MAIS DE PRATA 925, VOU ENVIAR UMAS PEÇAS PARA ELA, VAI TENTAR VENDER OS 500 ATE O ACERTO, SE NAO ELA VAI PEGAR EM PEÇAS PARA ELA PODER CONTINUAR NA EQUIPE"
                             },
                    "3421":  {
-                                "situacaoPg":  "",
+                                "situacaoPg":  "SAIU",
                                 "pedidoProximoMes":  "",
-                                "responsavelMontagem":  "Kathlyn",
+                                "responsavelMontagem":  "",
                                 "checklist":  "",
                                 "assunto":  "",
                                 "dataUltimoContato":  "2026-11-30",
@@ -415,20 +469,29 @@
                                 "dataUltimoContato":  "",
                                 "obs":  ""
                             },
-                   "3426":  {
+                   "3425":  {
                                 "situacaoPg":  "",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
-                                "checklist":  "",
+                                "checklist":  "Montada",
+                                "assunto":  "",
+                                "dataUltimoContato":  "",
+                                "obs":  ""
+                            },
+                   "3426":  {
+                                "situacaoPg":  "PAGO",
+                                "pedidoProximoMes":  "",
+                                "responsavelMontagem":  "",
+                                "checklist":  "Entregue",
                                 "assunto":  "Gestão de metas",
                                 "dataUltimoContato":  "2026-11-26",
                                 "obs":  "PARABENIZEI SOBRE AS VENDAS E POR TER GANHADO OS PONTOS MAIS INCENTIVEI ELA A VENDER MAIS , ELA DISSE QUE ESTA CORRENDO ATRAS PARA CONSEGUIR VENDER "
                             },
                    "3427":  {
-                                "situacaoPg":  "",
+                                "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
-                                "checklist":  "",
+                                "checklist":  "Despachada",
                                 "assunto":  "",
                                 "dataUltimoContato":  "2026-11-30",
                                 "obs":  "PARABENIZEI PELAS VENDAS, INCENTIVEI ELA A VENDAS MAIS, ELA ME DISSE QUE ESTA MT FELIZ QUE CONSEGUIU VENDER MAIS DO QUE MES PASSADO, E QUE ESTA DISPOSTA A VENDER MAIS AINDA "
@@ -452,10 +515,10 @@
                                 "obs":  ""
                             },
                    "3435":  {
-                                "situacaoPg":  "",
+                                "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
-                                "checklist":  "",
+                                "checklist":  "Entregue",
                                 "assunto":  "Desempenho de vendas",
                                 "dataUltimoContato":  "2026-11-26",
                                 "obs":  "PARABENIZEI ELA SOBRE AS VENDAS DEI DICAS PARA ELA CONSEGUIR VENDER MAIS , ELA DISSE QUE ESTA COPRRENDO ATRAS "
@@ -464,13 +527,13 @@
                                 "situacaoPg":  "",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "Silvia",
-                                "checklist":  "",
+                                "checklist":  "Montada",
                                 "assunto":  "",
                                 "dataUltimoContato":  "",
                                 "obs":  ""
                             },
                    "3437":  {
-                                "situacaoPg":  "",
+                                "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
                                 "checklist":  "",
@@ -526,11 +589,11 @@
                    "3445":  {
                                 "situacaoPg":  "",
                                 "pedidoProximoMes":  "",
-                                "responsavelMontagem":  "Kathlyn",
+                                "responsavelMontagem":  "",
                                 "checklist":  "",
                                 "assunto":  "",
                                 "dataUltimoContato":  "",
-                                "obs":  ""
+                                "obs":  "saiu"
                             },
                    "3447":  {
                                 "situacaoPg":  "",
@@ -545,7 +608,7 @@
                                 "situacaoPg":  "",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
-                                "checklist":  "",
+                                "checklist":  "Montada",
                                 "assunto":  "Pré-baixa",
                                 "dataUltimoContato":  "2026-11-27",
                                 "obs":  "ENTREI EM CONTATO COM ELA PARA SABER SE TEM VENDAS , ESTOU AGUARDANDO O RETORNO"
@@ -652,7 +715,7 @@
                    "3486":  {
                                 "situacaoPg":  "",
                                 "pedidoProximoMes":  "",
-                                "responsavelMontagem":  "",
+                                "responsavelMontagem":  "Amanda",
                                 "checklist":  "",
                                 "assunto":  "Desempenho de vendas",
                                 "dataUltimoContato":  "2026-11-27",
@@ -837,6 +900,15 @@
                                 "assunto":  "Campanha de premiação",
                                 "dataUltimoContato":  "2026-11-25",
                                 "obs":  "FALEI  COM ELA PESSOALMENTE SOBRE A CAMPANHA  E INCENTIVEI ELA A VENDER "
+                            },
+                   "3592":  {
+                                "situacaoPg":  "",
+                                "pedidoProximoMes":  "",
+                                "responsavelMontagem":  "",
+                                "checklist":  "Montada",
+                                "assunto":  "",
+                                "dataUltimoContato":  "",
+                                "obs":  ""
                             }
                },
     "responsaveis":  {
@@ -1007,7 +1079,7 @@
                          "hadassa villela luiz":  "Amanda",
                          "jane conceiçao freire":  "Silvia",
                          "luana aparecida avila correia":  "",
-                         "irani nicolau araujo pereira":  "Kathlyn",
+                         "irani nicolau araujo pereira":  "",
                          "dhully aparecida serafim sousa":  "Kathlyn",
                          "mikaela nogueira da costa":  "Silvia",
                          "evelyn rocha paredes":  "Silvia",
@@ -1037,7 +1109,7 @@
                          "tatiele dias cardoso barreto":  "Silvia",
                          "stephanie cristina reis":  "Silvia",
                          "giovanna alves de oliveira":  "Amanda",
-                         "talita suellen evaristo de carvalho oliveira":  "Kathlyn",
+                         "talita suellen evaristo de carvalho oliveira":  "Amanda",
                          "aline lemes roquim":  "Kathlyn",
                          "juselena alves":  "Amanda",
                          "sara maria ferreira de freitas":  "Kathlyn",
@@ -1047,19 +1119,19 @@
                          "joyce teixeira ferraz de oliveira":  "",
                          "priscila luzia fernandes duarte":  "Silvia",
                          "marcia helena seles de andrade":  "Silvia",
-                         "yasmin karoline gomes de assis":  "Kathlyn",
+                         "yasmin karoline gomes de assis":  "",
                          "caroline dutra zanateli":  "",
                          "raissa ferreira de oliveira":  "",
                          "andresa roberta do nascimento":  "Kathlyn",
                          "laene magalhaes oliveira":  "Kathlyn",
-                         "gabrielle baroni sarto":  "Kathlyn",
+                         "gabrielle baroni sarto":  "",
                          "ana flavia ximenes da silva":  "Silvia",
                          "karliany de jesus souza":  "Kathlyn",
                          "ana beatriz santiago cardoso":  "Kathlyn",
                          "erika mariana dos santos":  "Kathlyn",
                          "paula regina silva ciscon":  "Silvia",
                          "rita  helena  alves":  "Silvia",
-                         "viviane de souza martins":  "Kathlyn",
+                         "viviane de souza martins":  "",
                          "aline ribeiro da silva":  "Kathlyn",
                          "jessica pereira de godoi":  "Silvia",
                          "camily vitoria dos reis lorena":  "Kathlyn",
@@ -1072,6 +1144,12 @@
                          "ivete caovila petruci":  "Kathlyn",
                          "liana aparecida soares":  "Kathlyn",
                          "thatiana fonseca domingues":  "Silvia",
-                         "jamily leite de souza":  "Silvia"
+                         "jamily leite de souza":  "Silvia",
+                         "samantha cristina de almeida":  "Kathlyn",
+                         "magdiele eugenia da silva":  "Kathlyn",
+                         "jennifer cristina batista":  "Kathlyn",
+                         "fernanda de paula silva":  "Amanda",
+                         "patricia  aparecida  batista":  "Amanda",
+                         "ana luiza felizardo junqueira":  "Kathlyn"
                      }
 }
