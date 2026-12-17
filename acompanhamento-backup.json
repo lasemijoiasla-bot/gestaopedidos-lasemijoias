@@ -806,7 +806,7 @@
                                 "situacaoPg":  "",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "Kathlyn",
-                                "checklist":  "",
+                                "checklist":  "Montada",
                                 "assunto":  "Outros",
                                 "dataUltimoContato":  "2026-11-27",
                                 "obs":  "ELA ESTA SEM CELULAR POIS O CELULAR DELA QUEBROU JA ENTRAMOS EM CONTATO COM O MARIDO QUE É POR ONDE ESTOU COMUNICANDO COM ELA . \nATE AGORA ELA SÓ TEM ESSA VENDA "
@@ -965,6 +965,15 @@
                                 "obs":  "FALEI COM ELA SOBRE A CAMPANHA E TAMBEM DISSE PARA ELA SE TEM VENDAS PARA LANÇAR ESTOU AGUARDANDO O RETORNO"
                             },
                    "3529":  {
+                                "situacaoPg":  "",
+                                "pedidoProximoMes":  "",
+                                "responsavelMontagem":  "",
+                                "checklist":  "Montada",
+                                "assunto":  "",
+                                "dataUltimoContato":  "",
+                                "obs":  ""
+                            },
+                   "3531":  {
                                 "situacaoPg":  "",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
