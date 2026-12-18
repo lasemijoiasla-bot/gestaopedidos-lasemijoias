@@ -721,6 +721,15 @@
                                 "dataUltimoContato":  "",
                                 "obs":  "saiu"
                             },
+                   "3468":  {
+                                "situacaoPg":  "",
+                                "pedidoProximoMes":  "",
+                                "responsavelMontagem":  "",
+                                "checklist":  "Despachada",
+                                "assunto":  "",
+                                "dataUltimoContato":  "",
+                                "obs":  ""
+                            },
                    "3471":  {
                                 "situacaoPg":  "",
                                 "pedidoProximoMes":  "",
@@ -904,7 +913,7 @@
                    "3504":  {
                                 "situacaoPg":  "",
                                 "pedidoProximoMes":  "",
-                                "responsavelMontagem":  "",
+                                "responsavelMontagem":  "Silvia",
                                 "checklist":  "",
                                 "assunto":  "",
                                 "dataUltimoContato":  "",
@@ -949,7 +958,7 @@
                    "3513":  {
                                 "situacaoPg":  "",
                                 "pedidoProximoMes":  "",
-                                "responsavelMontagem":  "",
+                                "responsavelMontagem":  "Amanda",
                                 "checklist":  "",
                                 "assunto":  "Outros",
                                 "dataUltimoContato":  "2026-11-27",
@@ -1182,7 +1191,7 @@
                          "jaqueline gomes braga":  "Silvia",
                          "drielle aparecida barbosa":  "Kathlyn",
                          "tamy ananda da silva costa":  "Kathlyn",
-                         "amanda pereira roquim":  "",
+                         "amanda pereira roquim":  "Amanda",
                          "dadiene cristina santiago":  "Kathlyn",
                          "maria eduarda dias alves":  "Kathlyn",
                          "mariana pereira morais miranda":  "Kathlyn",
@@ -1329,7 +1338,7 @@
                          "julia rafaela da silva esteves":  "Silvia",
                          "tatiana soares ponzo de castro felix":  "Silvia",
                          "erica lefol ferreira":  "Kathlyn",
-                         "rebecca coelho falconi machado":  "",
+                         "rebecca coelho falconi machado":  "Silvia",
                          "ivete caovila petruci":  "Kathlyn",
                          "liana aparecida soares":  "",
                          "thatiana fonseca domingues":  "Silvia",
@@ -1351,6 +1360,11 @@
                          "maria clara silveira santos":  "Amanda",
                          "anelise flogeri":  "Amanda",
                          "cristiane fortunato conceiçao da silva":  "Kathlyn",
-                         "priscila aparecida lourenço acioli":  "Kathlyn"
+                         "priscila aparecida lourenço acioli":  "Kathlyn",
+                         "luana gabriela rodrigues de souza":  "Amanda",
+                         "maria eduarda ribeiro gomes":  "Kathlyn",
+                         "elaine barbosa":  "Kathlyn",
+                         "heloa resende candido":  "Kathlyn",
+                         "liliany noleto soares":  "Silvia"
                      }
 }
