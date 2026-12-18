@@ -893,7 +893,7 @@
                                 "obs":  "FALEI COM ELA PARA ELA PEGAR MAIS FIRME ESSE MES POIS O MES PASSADO NÃO ATINGIU A META MINIMA DEI MAIS UMA CHANCE PARA ELA , E FALEI SOBRE A CAMPANHA DE DEZEMBRO"
                             },
                    "3503":  {
-                                "situacaoPg":  "",
+                                "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "Kathlyn",
                                 "checklist":  "",
@@ -915,6 +915,15 @@
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
                                 "checklist":  "Despachada",
+                                "assunto":  "",
+                                "dataUltimoContato":  "",
+                                "obs":  ""
+                            },
+                   "3510":  {
+                                "situacaoPg":  "",
+                                "pedidoProximoMes":  "",
+                                "responsavelMontagem":  "",
+                                "checklist":  "Montada",
                                 "assunto":  "",
                                 "dataUltimoContato":  "",
                                 "obs":  ""
@@ -967,7 +976,7 @@
                    "3519":  {
                                 "situacaoPg":  "",
                                 "pedidoProximoMes":  "",
-                                "responsavelMontagem":  "Kathlyn",
+                                "responsavelMontagem":  "",
                                 "checklist":  "",
                                 "assunto":  "",
                                 "dataUltimoContato":  "",
@@ -990,6 +999,15 @@
                                 "assunto":  "Campanha de premiação",
                                 "dataUltimoContato":  "2026-11-30",
                                 "obs":  "FALEI COM ELA SOBRE A CAMPANHA E TAMBEM DISSE PARA ELA SE TEM VENDAS PARA LANÇAR ESTOU AGUARDANDO O RETORNO"
+                            },
+                   "3527":  {
+                                "situacaoPg":  "",
+                                "pedidoProximoMes":  "",
+                                "responsavelMontagem":  "",
+                                "checklist":  "",
+                                "assunto":  "",
+                                "dataUltimoContato":  "",
+                                "obs":  ""
                             },
                    "3529":  {
                                 "situacaoPg":  "",
@@ -1275,7 +1293,7 @@
                          "victoria de cassia garcia":  "Silvia",
                          "alessandra valeria monte silva":  "Silvia",
                          "ruana vieira morais":  "Silvia",
-                         "carla mirela oliveira de almeida":  "Kathlyn",
+                         "carla mirela oliveira de almeida":  "",
                          "dayse dutra fonseca oliveira":  "Kathlyn",
                          "tatiele dias cardoso barreto":  "Silvia",
                          "stephanie cristina reis":  "Silvia",
@@ -1313,7 +1331,7 @@
                          "erica lefol ferreira":  "Kathlyn",
                          "rebecca coelho falconi machado":  "",
                          "ivete caovila petruci":  "Kathlyn",
-                         "liana aparecida soares":  "Kathlyn",
+                         "liana aparecida soares":  "",
                          "thatiana fonseca domingues":  "Silvia",
                          "jamily leite de souza":  "Silvia",
                          "samantha cristina de almeida":  "Kathlyn",
