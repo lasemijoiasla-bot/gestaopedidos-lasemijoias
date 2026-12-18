@@ -86,7 +86,7 @@
                                 "situacaoPg":  "",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
-                                "checklist":  "",
+                                "checklist":  "Montada",
                                 "assunto":  "Gestão de metas",
                                 "dataUltimoContato":  "2026-10-27",
                                 "obs":  "ENTREI EM CONTATO PARA SABER COMO ESTA INDO AS VENDAS DELA, SE PRECISA DE ALGUM SUPORTE E FALAR SOBRE A  CAMPANHA "
@@ -508,7 +508,7 @@
                    "3433":  {
                                 "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
-                                "responsavelMontagem":  "Kathlyn",
+                                "responsavelMontagem":  "",
                                 "checklist":  "",
                                 "assunto":  "",
                                 "dataUltimoContato":  "",
@@ -650,7 +650,7 @@
                                 "obs":  "SEMPRE ESTOU CONVERSANDO COM ELA , E INCENTIVO E FALEI SOBRE A CAMPANHA DE DEZEMBRO "
                             },
                    "3458":  {
-                                "situacaoPg":  "",
+                                "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "Silvia",
                                 "checklist":  "Montada",
@@ -685,6 +685,15 @@
                                 "dataUltimoContato":  "",
                                 "obs":  ""
                             },
+                   "3463":  {
+                                "situacaoPg":  "",
+                                "pedidoProximoMes":  "",
+                                "responsavelMontagem":  "",
+                                "checklist":  "Montada",
+                                "assunto":  "",
+                                "dataUltimoContato":  "",
+                                "obs":  ""
+                            },
                    "3464":  {
                                 "situacaoPg":  "",
                                 "pedidoProximoMes":  "",
@@ -713,7 +722,7 @@
                                 "obs":  ""
                             },
                    "3472":  {
-                                "situacaoPg":  "",
+                                "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
                                 "checklist":  "Entregue",
@@ -770,7 +779,7 @@
                                 "situacaoPg":  "",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "Silvia",
-                                "checklist":  "",
+                                "checklist":  "Montada",
                                 "assunto":  "",
                                 "dataUltimoContato":  "",
                                 "obs":  ""
@@ -793,6 +802,15 @@
                                 "dataUltimoContato":  "2026-11-27",
                                 "obs":  "ENTREI EM CONTATO PARA SABER COMO ESTA INDO AS VENDAS POIS NO PRIMEIRO MES ELA TEVE UM POUCO DE DIFICULDADE , MAIS ESTOU SEMPRE A COMPANHANDO ELA , PERGUNTEI SOBRE AS VENDAS COMO ESTA INDO  ELA DISSE QUE ESSE MES ESTA BEM MELHOR E QUE VAI CORRER ATRAS DE VENDER MAIS , ESTOU ACOMPANHANDO ELA "
                             },
+                   "3489":  {
+                                "situacaoPg":  "",
+                                "pedidoProximoMes":  "",
+                                "responsavelMontagem":  "Silvia",
+                                "checklist":  "",
+                                "assunto":  "",
+                                "dataUltimoContato":  "",
+                                "obs":  ""
+                            },
                    "3490":  {
                                 "situacaoPg":  "",
                                 "pedidoProximoMes":  "",
@@ -812,7 +830,7 @@
                                 "obs":  "ELA ESTA SEM CELULAR POIS O CELULAR DELA QUEBROU JA ENTRAMOS EM CONTATO COM O MARIDO QUE É POR ONDE ESTOU COMUNICANDO COM ELA . \nATE AGORA ELA SÓ TEM ESSA VENDA "
                             },
                    "3493":  {
-                                "situacaoPg":  "",
+                                "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "Silvia",
                                 "checklist":  "Despachada",
@@ -860,7 +878,7 @@
                                 "situacaoPg":  "",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
-                                "checklist":  "",
+                                "checklist":  "Montada",
                                 "assunto":  "Outros",
                                 "dataUltimoContato":  "2026-11-27",
                                 "obs":  "FALEI COM ELA PARA ELA PEGAR MAIS FIRME ESSE MES POIS O MES PASSADO NÃO ATINGIU A META MINIMA DEI MAIS UMA CHANCE PARA ELA , E FALEI SOBRE A CAMPANHA DE DEZEMBRO"
@@ -877,14 +895,14 @@
                    "3504":  {
                                 "situacaoPg":  "",
                                 "pedidoProximoMes":  "",
-                                "responsavelMontagem":  "Silvia",
+                                "responsavelMontagem":  "",
                                 "checklist":  "",
                                 "assunto":  "",
                                 "dataUltimoContato":  "",
                                 "obs":  ""
                             },
                    "3506":  {
-                                "situacaoPg":  "",
+                                "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
                                 "checklist":  "Montada",
@@ -950,7 +968,7 @@
                                 "situacaoPg":  "",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "Silvia",
-                                "checklist":  "",
+                                "checklist":  "Montada",
                                 "assunto":  "",
                                 "dataUltimoContato":  "",
                                 "obs":  ""
@@ -1227,7 +1245,7 @@
                          "dhully aparecida serafim sousa":  "Kathlyn",
                          "mikaela nogueira da costa":  "Silvia",
                          "evelyn rocha paredes":  "Silvia",
-                         "fayla dias pereira":  "Kathlyn",
+                         "fayla dias pereira":  "Silvia",
                          "edluci nazaré de carvalho":  "",
                          "leticia barreto nascimento lignani costa":  "",
                          "isabella  ribeiro brasil correa":  "Amanda",
@@ -1272,7 +1290,7 @@
                          "ana flavia ximenes da silva":  "Silvia",
                          "karliany de jesus souza":  "Kathlyn",
                          "ana beatriz santiago cardoso":  "Kathlyn",
-                         "erika mariana dos santos":  "Kathlyn",
+                         "erika mariana dos santos":  "",
                          "paula regina silva ciscon":  "Silvia",
                          "rita  helena  alves":  "Silvia",
                          "viviane de souza martins":  "",
@@ -1284,7 +1302,7 @@
                          "julia rafaela da silva esteves":  "Silvia",
                          "tatiana soares ponzo de castro felix":  "Silvia",
                          "erica lefol ferreira":  "Kathlyn",
-                         "rebecca coelho falconi machado":  "Silvia",
+                         "rebecca coelho falconi machado":  "",
                          "ivete caovila petruci":  "Kathlyn",
                          "liana aparecida soares":  "Kathlyn",
                          "thatiana fonseca domingues":  "Silvia",
