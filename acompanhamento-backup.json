@@ -353,7 +353,7 @@
                                 "obs":  ""
                             },
                    "3408":  {
-                                "situacaoPg":  "",
+                                "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
                                 "checklist":  "Montada",
@@ -407,7 +407,7 @@
                                 "obs":  ""
                             },
                    "3417":  {
-                                "situacaoPg":  "",
+                                "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
                                 "checklist":  "Montada",
@@ -658,6 +658,15 @@
                                 "dataUltimoContato":  "2026-11-27",
                                 "obs":  "SEMPRE ESTOU CONVERSANDO COM ELA , E INCENTIVO E FALEI SOBRE A CAMPANHA DE DEZEMBRO "
                             },
+                   "3457":  {
+                                "situacaoPg":  "PAGO",
+                                "pedidoProximoMes":  "",
+                                "responsavelMontagem":  "",
+                                "checklist":  "",
+                                "assunto":  "",
+                                "dataUltimoContato":  "",
+                                "obs":  ""
+                            },
                    "3458":  {
                                 "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
@@ -695,7 +704,7 @@
                                 "obs":  ""
                             },
                    "3463":  {
-                                "situacaoPg":  "",
+                                "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
                                 "checklist":  "Montada",
@@ -905,7 +914,7 @@
                                 "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "Kathlyn",
-                                "checklist":  "",
+                                "checklist":  "Montada",
                                 "assunto":  "",
                                 "dataUltimoContato":  "",
                                 "obs":  ""
