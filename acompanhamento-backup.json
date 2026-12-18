@@ -2,7 +2,7 @@
     "mes":  "2026-12",
     "linhas":  {
                    "3234":  {
-                                "situacaoPg":  "",
+                                "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
                                 "checklist":  "Montada",
