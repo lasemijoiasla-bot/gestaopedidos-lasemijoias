@@ -587,7 +587,7 @@
                                 "obs":  "VSEMPRE CONVERSO COM ELA SOBRE AS VENDAS , ELA DISSE QUE TEM VENDAS MAIS AINDA NÃO TEVE TEMPO DE LANÇAR "
                             },
                    "3439":  {
-                                "situacaoPg":  "",
+                                "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
                                 "checklist":  "Montada",
@@ -830,10 +830,10 @@
                                 "obs":  "SEMPRE FALO COM ELA"
                             },
                    "3480":  {
-                                "situacaoPg":  "",
+                                "situacaoPg":  "SAIU",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "Kathlyn",
-                                "checklist":  "Despachada",
+                                "checklist":  "Montada",
                                 "assunto":  "",
                                 "dataUltimoContato":  "",
                                 "obs":  ""
@@ -866,7 +866,7 @@
                                 "obs":  ""
                             },
                    "3486":  {
-                                "situacaoPg":  "",
+                                "situacaoPg":  "SAIU",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "Amanda",
                                 "checklist":  "Montada",
@@ -1019,7 +1019,7 @@
                                 "obs":  ""
                             },
                    "3512":  {
-                                "situacaoPg":  "",
+                                "situacaoPg":  "SAIU",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "Silvia",
                                 "checklist":  "",
@@ -1028,7 +1028,7 @@
                                 "obs":  ""
                             },
                    "3513":  {
-                                "situacaoPg":  "",
+                                "situacaoPg":  "SAIU",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "Amanda",
                                 "checklist":  "",
@@ -1121,7 +1121,7 @@
                                 "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
-                                "checklist":  "Montada",
+                                "checklist":  "Despachada",
                                 "assunto":  "",
                                 "dataUltimoContato":  "",
                                 "obs":  ""
@@ -1148,7 +1148,7 @@
                                 "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
-                                "checklist":  "Montada",
+                                "checklist":  "Despachada",
                                 "assunto":  "",
                                 "dataUltimoContato":  "",
                                 "obs":  ""
@@ -1163,7 +1163,7 @@
                                 "obs":  ""
                             },
                    "3533":  {
-                                "situacaoPg":  "",
+                                "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
                                 "checklist":  "Montada",
@@ -1193,7 +1193,7 @@
                                 "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
-                                "checklist":  "Montada",
+                                "checklist":  "Despachada",
                                 "assunto":  "",
                                 "dataUltimoContato":  "",
                                 "obs":  ""
@@ -1217,7 +1217,7 @@
                                 "obs":  "FALEI COM ELA SOBRE A CAMPANHA ELA DISSE QUE VAI CORRER ATRAS POIS ELA QUER VENDER MAIS ESSE MES DE DEZEMBRO , SEMPRE ESTOU CONVERSANDO COM ELA E AJUDANDO ELA A VENDER "
                             },
                    "3543":  {
-                                "situacaoPg":  "",
+                                "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
                                 "checklist":  "Montada",
@@ -1244,7 +1244,7 @@
                                 "obs":  "ELA VEIO AQUI PESSOALMENTE MONTAR A MALETA E CONVERSEI COM ELA SOBRE A CAMPANHA E INCENTIVEI ELA A VENDER , ELA DISSE QUE VAI CORRER ATRAS "
                             },
                    "3553":  {
-                                "situacaoPg":  "",
+                                "situacaoPg":  "PAGO",
                                 "pedidoProximoMes":  "",
                                 "responsavelMontagem":  "",
                                 "checklist":  "Montada",
